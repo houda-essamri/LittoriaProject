@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LITTORIA | WRITE CHAPTER</title>
+    <link rel="stylesheet" href="/Frontend/src/css/write.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+     <nav>
+        <a href="#" class="logo">LITTORIA</a>
+        <div class="nav-actions">
+            <button class="nav-link btn-publish" id="publishStory">Finalize Chapter</button>
+        </div>
+    </nav>
+    <div class="container">
+        <div id="writing-area">
+            <div class="chapter-header">
+                <span id="out-genre" style="font-size: 0.7rem; letter-spacing: 4px; color: var(--color-gold); text-transform: uppercase;">chapter</span>
+                <input type="text" class="chapter-title-input" value="Chapter title">
+            </div>
+
+            <textarea class="text-editor" placeholder="Start writing your masterpiece..."></textarea>
+
+        </div>
+    </div>
+    <script src="/Frontend/src/Controller/writeChapterController.js"></script>
+</body>
+</html>

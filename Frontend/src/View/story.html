@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Littoria | The Last Scribe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/Frontend/src/css/story.css">
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo">Littoria</a>
+        <div class="nav-links">
+            <a href="home.html">HOME</a>
+            <a href="write.html">WRITE</a>
+            <a href="profile.html">PROFILE</a>
+            <a href="indic.html">LOG OUT</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="hero-section">
+            <div class="art-frame" id="cover">
+                <!-- Cover -->
+            </div>
+
+            <div class="meta-right">
+                <div class="meta-top">
+                    <span class="category-tag" id="genre">
+                        <!-- Genre -->
+                    </span>
+                    <h1 id="title">
+                        <!-- Title -->
+                    </h1>
+                    <p class="author" id="authoor">
+                        <a href="#" id="authorLink" style="color: var(--gold); text-decoration: none; border-bottom: 1px solid transparent; transition: 0.3s;">
+                            <span id="author"></span>
+                        </a>
+                        <!-- author -->
+                    </p>
+                    <p class="description" id="description">
+                        <!-- description -->
+                    </p>
+                </div>
+
+                <div class="actions">
+                    <button class="btn-minimal" id="like">
+                        <span style="font-size: 1.2rem;">♡</span> Like 
+                    </button>
+                    <button class="btn-minimal" id="addToFavorites">
+                        <span style="font-size: 1.2rem;">✧</span> Add to Favorites
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="chapter-section" id="chapterSection">
+            <h3 class="section-label">Chapters</h3>
+                <!-- chapters -->
+        </div>
+    </div>
+    <script src="../Controller/storyController.js"></script>
+</body>
+</html>

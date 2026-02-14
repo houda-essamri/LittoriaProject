@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LITTORIA | HOME</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/home.css">
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo">LITTORIA</a>
+       <div class="search-field">
+    
+        <div class="input-wrapper">
+            <input type="text" id="searchInput" placeholder="Search titles...">
+            <div class="focus-line"></div>
+        </div>
+    </div>
+        <div class="nav-actions">
+           <div class="nav-links">
+            <a href="home.html">HOME</a>
+            <a href="write.html">WRITE</a>
+            <a href="profile.html">PROFILE</a>
+            <a href="indic.html">LOG OUT</a>
+        </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div id="allStories">
+            <section class="section-header">
+                <span class="label-style" id="subTitle">Last stories</span>
+                <h2 class="playfair-title" id="bigTitle">A New World Awaits</h2>
+            </section>
+            
+            <div class="slider-wrapper">
+                <button class="nav-btn prev" onclick="scrollSlider('row1', -1)">❮</button>
+                <div class="story-slider" id="row1"></div>
+                <button class="nav-btn next" onclick="scrollSlider('row1', 1)">❯</button>
+            </div>
+        </div>
+        <div id="favoritesSide">
+            <section class="section-header" style="margin-top: 4rem;">
+                <span class="label-style" >Your favorites</span>
+                <h2 class="playfair-title">Continue Journey</h2>
+            </section>
+            
+            <div class="slider-wrapper" >
+                <button class="nav-btn prev" onclick="scrollSlider('row2', -1)">❮</button>
+                <div class="story-slider" id="row2"></div>
+                <button class="nav-btn next" onclick="scrollSlider('row2', 1)">❯</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 LITTORIA CREATIVE STUDIO. ALL RIGHTS RESERVED.
+    </footer>
+
+    <script src="../Controller/homeController.js"></script>
+    
+</body>
+</html>

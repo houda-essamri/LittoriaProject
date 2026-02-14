@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LITTORIA | CREATIVE STUDIO</title>
+    <link rel="stylesheet" href="../css/write.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo">LITTORIA</a>
+        <div class="nav-actions">
+            <button class="nav-link" id="saveStory">Save Draft</button>
+            <button class="nav-link btn-publish" id="publishStory">Publish Story</button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div id="setup-view" class="hero-section">
+            <div class="art-frame">
+                <div id="image-preview" class="preview-image">Tap to upload cover art</div>
+                <input type="file" id="file-input" accept="image/*" style="display: none">
+            </div>
+
+            <div class="meta-right">
+                <span class="label-style">Manuscript Title</span>
+                <input type="text" id="in-title" class="input-transparent h1-input" placeholder="Title of your work">
+                
+                <span class="label-style">Category</span>
+                <input type="text" id="in-genre" class="input-transparent genre-input" placeholder="e.g. Roman Noir, Fantasy">
+
+                <div style="margin-top: 2rem;">
+                    <span class="label-style">Descrption</span>
+                    <textarea id="in-desc" class="input-transparent desc-input" placeholder="The essence of your story..."></textarea>
+                </div>
+
+                <div style="margin-top: 3rem;">
+                    <button class="btn-action" id="startBtn">Begin Chapter I →</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="/Frontend/src/Controller/writeController.js"></script>
+</body>
+</html>

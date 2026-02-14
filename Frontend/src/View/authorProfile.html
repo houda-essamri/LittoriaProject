@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LITTORIA | CURATOR ARCHIVE</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,400&family=Inter:wght@200;300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/authorProfile.css">
+    
+</head>
+<body>
+    <div class="profile-bg-glow"></div>
+    
+    <nav>
+        <a href="#" class="logo">Littoria</a>
+        <div class="nav-links">
+            <a href="home.html">HOME</a>
+            <a href="write.html">WRITE</a>
+            <a href="profile.html">PROFILE</a>
+            <a href="indic.html">LOG OUT</a>
+        </div>
+    </nav>
+
+    <header class="royal-header">
+        <div class="profile-main">
+            <h1 id="userName" class="fade-in">...</h1>
+            <p id="userQuote" class="user-bio"></p>
+            
+            <div class="profile-stats-pill">
+                <div class="stat"><span id="workCount">0</span> <span>Manuscripts</span></div>
+                <div class="divider"></div>
+                <div class="stat"><span>Author</span></div>
+            </div>
+        </div>
+    </header>
+<main class="collection-section">
+    <div class="section-label">
+        <span class="line"></span>
+        <span class="text">The Bibliography</span>
+        <span class="line"></span>
+    </div>
+
+    <div class="stories-grid" id="publicStoriesGrid">
+        </div>
+</main>
+    <script src="../Controller/authorProfileController.js"></script>
+</body>
+    
+</html>

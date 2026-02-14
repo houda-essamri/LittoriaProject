@@ -1,0 +1,282 @@
+:root {
+    --color-bg: #1D1915; 
+    --color-gold: #c5a367;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1D1915;
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+    height: 100vh;
+    overflow: hidden;
+}
+
+nav {
+    position: fixed;
+    top: 0; width: 100%;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 1.5rem 5%;
+    background: linear-gradient(to bottom, var(--color-bg) 50%, transparent);
+    z-index: 1000;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    letter-spacing: 4px;
+    text-decoration: none;
+    color: var(--color-text-main);
+    text-transform: uppercase;
+}
+.nav-links a {
+    font-family: 'Inter', sans-serif;
+    color: var(--color-gold);
+    text-decoration: none;
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-left: 2rem;
+}
+
+.nav-links a:hover { color: #fff; }
+
+/* Main Container */
+.main-container {
+    display: flex;
+    height: 100vh;
+}
+
+/* Left Side: Editorial Form */
+.form-section {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 8%;
+}
+
+.form-wrapper {
+    width: 90%;
+    max-width: 340px;
+    animation: slideUp 1s ease-out;
+}
+
+.editorial-box {
+    border-top: 1px solid rgba(255, 255, 255, 0);
+    border-bottom: 1px solid rgba(255, 255, 255, 0);
+    padding: 80px 0;
+}
+
+.form-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    letter-spacing: 2px;
+    font-weight: 600;
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+.input-field {
+    position: relative;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-field label {
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: rgba(255, 255, 255, 0.667);
+    margin-bottom: 3px;
+}
+
+.input-field input {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    color: #fff;
+    padding: 10px 0;
+    font-size: 14px;
+    outline: none;
+    letter-spacing: 1px;
+    transition: 0.4s;
+}
+
+.input-field .focus-line {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: #fff;
+    transition: 0.4s ease;
+}
+
+.input-field input:focus ~ .focus-line { width: 100%; }
+
+/* Button - Museum Style */
+.btn-login {
+    width: 100%;
+    padding: 22px;
+    background: #fff;
+    color: #000;
+    border: none;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 5px;
+    cursor: pointer;
+    transition: 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    margin-top: 20px;
+}
+
+.btn-login:hover {
+    background: transparent;
+    color: #fff;
+    box-shadow: inset 0 0 0 1px #fff;
+}
+
+.form-footer {
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.form-footer a {
+    color: rgba(248, 214, 177, 0.765);
+    font-size: 10px;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.form-footer p {
+    color: rgba(255, 255, 255, 0.765);
+    font-size: 10px;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+.form-footer .dot {
+    width: 3px;
+    height: 3px;
+    background: rgba(255, 255, 255, 0.306);
+    border-radius: 50%;
+}
+
+/* Right Side: Image Display */
+.image-section {
+    flex: 1.2;
+    background-color: #1D1915;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.art-frame {
+    width: 85%;
+    height: 75%;
+    position: relative;
+    padding: 20px;
+    background: #3A3126;
+    box-shadow: 0 40px 100px rgba(0,0,0,0.6);
+}
+
+.art-content {
+    width: 100%;
+    height: 100%;
+    background: url('/Frontend/assets/Retro\ Phone\ Wallpaper\ Images.jpg') center/cover no-repeat;
+    filter: brightness(0.7);
+}
+
+.overlay-text {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    font-size: 11px;
+    letter-spacing: 5px;
+    color: rgba(255,255,255,0.4);
+}
+
+
+
+/* Inputs sign Up */
+
+
+.form-titleS {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    letter-spacing: 2px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+
+.input-fieldS {
+    position: relative;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-fieldS label {
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: rgba(255, 255, 255, 0.667);
+    margin-bottom: 3px;
+}
+.input-fieldS input {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    color: #fff;
+    padding: 4px 0;
+    font-size: 14px;
+    outline: none;
+    letter-spacing: 1px;
+    transition: 0.4s;
+}
+
+.input-fieldS .focus-line {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: #fff;
+    transition: 0.4s ease;
+}
+
+.input-fieldS input:focus ~ .focus-line { width: 100%; }
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus, 
+input:-webkit-autofill:active {
+
+    -webkit-box-shadow: 0 0 0px 1000px #1D1915 inset !important;
+
+    -webkit-text-fill-color: #ffffff !important;
+
+    font-family: 'Montserrat', sans-serif !important;
+  
+    transition: background-color 5000s ease-in-out 0s;
+}
+
+/* Animations */
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .image-section { display: none; }
+    .form-section { padding: 0 20px; }
+}

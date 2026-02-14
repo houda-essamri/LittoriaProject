@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LITTORIA | SIGN IN</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/sign.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">LITTORIA<br></div>
+        <div class="nav-links">
+            <a href="indic.html">HOME</a>
+            <a href="#">SIGN IN</a>
+            <a href="signUp.html">SIGN UP</a>
+        </div>
+    </nav>
+    
+    <main class="main-container">
+        <section class="form-section">
+            <div class="form-wrapper">
+                <div class="editorial-box">
+                    <h1 class="form-title">SIGN IN</h1>
+                    
+                    <form class="signin-form">
+                        <div class="input-field">
+                            <label>USERNAME</label>
+                            <input type="text" id="username" required>
+                            <span class="focus-line"></span>
+                        </div>
+                        
+                        <div class="input-field">
+                            <label>PASSWORD</label>
+                            <input type="password" id="password" required>
+                            <span class="focus-line"></span>
+                        </div>
+                        
+                        <button type="submit" id="loginBtn" class="btn-login">LOGIN</button>
+                    </form>
+                    
+                    <div class="form-footer">
+                        <p>Still with no account ? </p>
+                        <span class="dot"></span>
+                        <a href="signUp.html">Create one now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="image-section">
+            <div class="art-frame">
+                
+                <div class="art-content"></div>
+            </div>
+        </section>
+    </main>
+    <script src="/Frontend/src/Controller/signInController.js"></script>
+</body>
+</html>

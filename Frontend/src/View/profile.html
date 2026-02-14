@@ -1,0 +1,155 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LITTORIA | CURATOR PROFILE</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,400&family=Inter:wght@200;300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/profile.css">
+</head>
+<body>
+   <nav>
+        <a href="#" class="logo">Littoria</a>
+        <div class="nav-links">
+            <a href="home.html">HOME</a>
+            <a href="write.html">WRITE</a>
+            <a href="profile.html">PROFILE</a>
+            <a href="indic.html">LOG OUT</a>
+        </div>
+    </nav>
+<header class="dashboard-header">
+    <div class="user-identity">
+        <h1 id="userName"></h1>
+        <p class="user-quote" id="userQuote" placeholder="No bio Yet"></p>
+        <div class="header-actions">
+            <a href="#" class="edit-btn" onclick="editProfile()">Edit Profile</a>
+        </div>
+    </div>
+
+    <div class="dashboard-stats">
+        <div class="stat-box">
+            <span class="stat-count" id="workCount"></span>
+            <span class="stat-label"></span>
+        </div>
+        <div class="stat-box">
+            <span class="stat-count" id="publishedCount"></span>
+            <span class="stat-label"></span>
+        </div>
+    </div>
+</header>
+
+<div class="section-divider">
+    <h2 class="section-title">Your Work</h2>
+    <button class="btn-add" onclick="addWork()">+ Create New</button>
+</div>
+
+<main class="archive-grid" id="mainGrid">
+    
+    </main> -->
+<!-- 
+<script>
+    function editProfile() {
+        const name = prompt("Change Name:", document.getElementById('userName').innerText);
+        const quote = prompt("Change Quote:", document.getElementById('userQuote').innerText);
+        if (name) document.getElementById('userName').innerText = name;
+        if (quote) document.getElementById('userQuote').innerText = quote;
+    }
+
+    function addWork() {
+        alert("Drafting a new manuscript...");
+    }
+
+    // Story data
+    const stories = [
+        { title: "The Gilded Cage", genre: "Fantasy" },
+        { title: "Silver Echoes", genre: "Mystery" },
+        { title: "Cairo Nights", genre: "Noir" },
+        { title: "Midnight Ink", genre: "Gothic" },
+        { title: "Dust & Bone", genre: "Poetry" }
+    ];
+
+    const grid = document.getElementById('mainGrid');
+
+    for (let i = 0; i < 12; i++) {
+        const s = stories[i % stories.length];
+        grid.innerHTML += `
+            <a href="#" class="story-card">
+                <div class="img-frame">
+                    <img src="https://picsum.photos/400/600?random=${i}" alt="">
+                </div>
+                <span class="genre">${s.genre}</span>
+                <h2 class="title">${s.title}</h2>
+                <div class="meta">
+                    Archive Reference #${100 + i}
+                </div>
+            </a>
+        `;
+    }
+</script> -->
+    <!-- <script src="../Controller/profileController.js"></script>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LITTORIA | CURATOR PROFILE</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,400&family=Inter:wght@200;300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/profile.css">
+</head>
+<body>
+   <nav>
+        <a href="#" class="logo">Littoria</a>
+        <div class="nav-links">
+            <a href="home.html">HOME</a>
+            <a href="write.html">WRITE</a>
+            <a href="profile.html">PROFILE</a>
+            <a href="indic.html">LOG OUT</a>
+        </div>
+    </nav>
+<header class="dashboard-header">
+    <div class="user-identity">
+        <h1 id="userName"></h1>
+        <p class="user-quote" id="userQuote" placeholder="No bio Yet"></p>
+        <div class="header-actions">
+            <a href="#" class="edit-btn" onclick="editProfile()">Edit Profile</a>
+        </div>
+    </div>
+
+    <div class="dashboard-stats">
+        <div class="stat-box">
+            <span class="stat-count" id="workCount"></span>
+            <span class="stat-label"></span>
+        </div>
+        <div class="stat-box">
+            <span class="stat-count" id="publishedCount"></span>
+            <span class="stat-label"></span>
+        </div>
+    </div>
+</header>
+
+<div class="section-divider">
+</div>
+<div class="filter-container">
+    <div class="filter-pill">
+        <button class="filter-btn active" onclick="filterWork('all', event)">My Work</button>
+        <div class="pill-divider"></div>
+        <button class="filter-btn" onclick="filterWork('favorites', event)">Favorites</button>
+        <div class="pill-divider"></div>
+        <button class="filter-btn" onclick="filterWork('likes', event)">Liked</button>
+    </div>
+</div>
+<div class="actions-container">
+    <button id="addWorkBtn" class="btn-add" onclick="addWork()">+ Create New</button>
+</div>
+<main class="archive-grid" id="mainGrid">
+    
+    </main>
+
+    <script src="../Controller/profileController.js"></script>
+
+    
+</body>
+</html>

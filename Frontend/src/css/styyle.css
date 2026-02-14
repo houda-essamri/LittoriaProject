@@ -1,0 +1,187 @@
+:root {
+    --color-bg: #1D1915; 
+    --color-gold: #c5a367;
+    --color-text-main: #ffffff;
+    --color-text-dim: rgba(255, 255, 255, 0.5);
+    --border-frame: #2a2624;
+    --transition: all 0.5s cubic-bezier(0.2, 1, 0.3, 1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #1D1915;
+    color: #fff;
+    overflow: hidden; 
+}
+
+/* --- Navigation --- */
+nav {
+    position: fixed;
+    top: 0; width: 100%;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 1.5rem 5%;
+    background: linear-gradient(to bottom, var(--color-bg) 50%, transparent);
+    z-index: 1000;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    letter-spacing: 4px;
+    text-decoration: none;
+    color: var(--color-text-main);
+    text-transform: uppercase;
+}
+.nav-links a {
+    font-family: 'Inter', sans-serif;
+    color: var(--color-gold);
+    text-decoration: none;
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-left: 2rem;
+}
+
+.nav-links a:hover { color: #fff; }
+/* --- Structure Split Screen --- */
+.hero-container {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    position: relative;
+}
+
+.hero-left {
+    flex: 1.2; /* Plus large que la droite */
+    background: url('/Frontend/assets/𝙻𝚒𝚟𝚒𝚗𝚐\ 𝚊\ 𝚝𝚑𝚘𝚞𝚜𝚊𝚗𝚍\ 𝚕𝚒𝚟𝚎𝚜….jpg') center/cover no-repeat;
+    position: relative;
+}
+
+.hero-left::after {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 0, 0.2); /* Filtre sombre léger */
+}
+
+.hero-right {
+    flex: 0.8;
+    background-color: #1D1915;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 10%;
+    position: relative;
+}
+
+/* --- Labels et Textes --- */
+.location-label {
+    position: absolute;
+    top: 30px;
+    right: -50px; /* Aligné avec le milieu */
+    font-size: 14px;
+    z-index: 5;
+    letter-spacing: 2px;
+}
+
+.top-info {
+    margin-top: 30%;
+    font-size: 15px;
+    color: #888;
+    margin-bottom: 100px;
+    line-height: 1.6;
+    max-width: 350px;
+    align-self: flex-end;
+}
+
+.bottom-info {
+    font-size: 15px;
+    color: #666;
+    line-height: 1.5;
+    max-width: 350px;
+    align-self: flex-start;
+    margin-bottom: 20%;
+}
+
+/* --- Titre Central (Superposé) --- */
+.main-title {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: left;
+    width: 90%;
+    pointer-events: none; /* Laisse cliquer à travers */
+}
+
+.main-title h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(3rem, 6vw, 5rem);
+    line-height: 0.9;
+    text-transform: uppercase;
+}
+
+.dates {
+    margin-top: 20px;
+    font-size: 18px;
+    letter-spacing: 2px;
+    color: rgba(255,255,255,0.9);
+}
+
+/* --- Social Icons --- */
+.social-icons {
+    position: absolute;
+    bottom: 30px;
+    right: 50px;
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons span {
+    border: 1px solid #444;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+    margin-top: 0;
+}
+
+.btn-auth {
+    width: 40%;
+    padding: 15px;
+    background: #fff;
+    color: #000;
+    border: none;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 10px;
+    letter-spacing: 5px;
+    cursor: pointer;
+    transition: 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    margin-top: 10px;
+}
+
+.btn-auth:hover {
+    background: transparent;
+    color: #fff;
+    box-shadow: inset 0 0 0 1px #fff;
+}
+
+
+
